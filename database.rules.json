@@ -1,0 +1,17 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "users": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid",
+        "plans": {
+          "$planId": {
+            ".validate": "newData.hasChildren(['title', 'steps', 'createdAt', 'updatedAt']) && newData.child('title').isString() && newData.child('title').val().length <= 80 && newData.child('steps').isString() && newData.child('steps').val().length <= 1200"
+          }
+        }
+      }
+    }
+  }
+}
