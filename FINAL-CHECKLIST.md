@@ -80,7 +80,7 @@ This checklist describes the files in the supplied ZIP and the checks performed 
 - [x] Existing Next.js app, app-router pages, shared React Context, reusable components, and realistic educational content.
 - [x] TypeScript project config and typed auth, account CRUD, chat UI/API, Firebase client, and public feed modules added; legacy pages remain JavaScript during incremental migration.
 - [x] Tailwind CSS 4 configured through PostCSS and used by the new sign-in screen.
-- [x] Exported low-fidelity wireframe added as `WIREFRAME.svg` and `WIREFRAME.png` for dashboard, action-plan, and chatbot flows.
+- [x] Exported low-fidelity wireframes added as `WIREFRAME.svg` and `WIREFRAME.png` for the home, assessment, recovery, safety guides, chat, and sign-in pages.
 - [x] Student-authored product assumptions remain unchanged in `PRODUCT-ASSUMPTION.md`.
 - [x] Design tokens and components documented in `DESIGN-SYSTEM.md`.
 - [x] Firebase Email/Password and Google sign-in UI and shared auth state implemented; account page redirects signed-out users.

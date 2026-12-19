@@ -53,6 +53,6 @@ Deploy the repository with Vercel or another Next.js host. Configure all variabl
 
 - `PRODUCT-ASSUMPTION.md` is the student-authored product assumptions document.
 - `DESIGN-SYSTEM.md` records the current UI tokens and components.
-- `WIREFRAME.svg` and `WIREFRAME.png` are exported low-fidelity wireframes for the dashboard, action-plan, and chat flows; the team should review them before submission.
+- `WIREFRAME.svg` and `WIREFRAME.png` are exported low-fidelity wireframes for the home, assessment, recovery, safety guides, chat, and sign-in pages; the team should review them before submission.
 - `DEMO-SCRIPT.md` provides a short walkthrough outline for the team to record.
 - GitHub issue/PR evidence from both team members, the deployed URL, and the short demo still need to be supplied by the team; this repository cannot establish those external contributions or accounts.
