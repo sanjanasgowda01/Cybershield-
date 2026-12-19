@@ -1,41 +1,47 @@
-# CyberShield design system
+CyberShield Design System
 
-These tokens and reusable patterns are taken from the current app styles in `app/globals.css`.
+The CyberShield design system defines the visual appearance and reusable interface elements of the application. It maintains consistency across all pages and provides a clean, modern, and user-friendly experience. The design system is based on the existing styles in `app/globals.css`.
 
-## Colors
+1. Colors
 
-| Role | Token | Value | Use |
-|---|---|---|---|
-| Primary | `--navy` | `#0b1d32` | Brand, header actions, footer |
-| Secondary | `--cyan` | `#19bfd0` | Main call-to-action gradient and highlights |
-| Accent | `--blue` | `#1682d4` | Secondary emphasis and interactive accents |
-| Background | `--pale` / white | `#f4f8fa` / `#ffffff` | Quiet panels / page and card surfaces |
-| Text | `--ink` / `--muted` | `#12283f` / `#6e7e8d` | Main text / supporting text |
-| Error | `--red` | `#c54c57` | Form and request errors |
-| Success | `--green` | `#15845b` | Completed or positive status |
-| Warning | `--orange` | `#c77b22` | Caution and attention states |
-| Border | `--line` | `#e5ebef` | Card and control boundaries |
+CyberShield uses a combination of navy blue, cyan, and white to create a professional appearance that represents security, trust, and reliability. The primary color is navy blue (#0b1d32), which is mainly used for branding, headers, and footers. Cyan (#19bfd0) is used as the secondary color for call-to-action buttons, gradients, and highlights. Blue (#1682d4) is used as an accent color for interactive elements and additional emphasis.
 
-## Typography
+The background uses a light pale shade (#f4f8fa) and white (#ffffff) to maintain a clean interface. The main text color is dark ink (#12283f), while muted gray-blue (#6e7e8d) is used for supporting text and descriptions. Red (#c54c57) represents errors, green (#15845b) indicates successful actions, and orange (#c77b22) is used for warning messages. Light gray (#e5ebef) is used for borders and separators.
 
-- **Font families:** Manrope for display headings; DM Sans for body text and controls; system sans-serif fallbacks.
-- **Headings:** Manrope 700–800. Hero headings scale from 41–61px; page headings scale from 34–45px; card headings are about 13–19px.
-- **Body:** DM Sans, normally 15px at the document level; compact card copy ranges from 10–13px with 1.6–1.75 line height.
-- **Buttons:** DM Sans, 12px, weight 700.
-- **Small text:** DM Sans, 8–10px for eyebrow labels (bold uppercase with 1.1–1.5px tracking); helper and breadcrumb text is typically 9–11px.
+ 2. Typography
 
-## Reusable components
+CyberShield uses Manrope and DM Sans font families to maintain readability and a modern appearance. Manrope is used for headings with font weights between 700 and 800. Main headings generally range from 34px to 61px depending on the page layout.
 
-- **Navbar and footer:** shared site navigation, brand mark, page links, and educational safety disclaimer.
-- **Buttons and links:** primary teal gradient, dark primary, and white bordered secondary variants with clear hover and disabled states.
-- **Cards:** feature, incident/safety guide, recommendation, privacy setting, action plan, and vulnerability cards share white surfaces, a light border, and compact spacing.
-- **Assessment controls:** question card, answer choices, progress bar, and previous/next actions.
-- **Recovery checklist:** seven checkable tasks, progress feedback, and reset action backed by shared context.
-- **Forms and status:** visible labels, focusable controls, inline error feedback, and empty/loading states.
-- **Account and chat:** protected action-plan editor/list and accessible chat message, status, input, and error components.
+DM Sans is used for body content, buttons, labels, and other interface elements. The normal body text size is approximately 15px, while smaller descriptions range from 10px to 13px. Buttons use a 12px bold font to make actions clear and noticeable. Small text, such as captions, helper messages, labels, and breadcrumbs, uses font sizes between 8px and 11px. System sans-serif fonts are used as fallbacks.
 
-## Layout and interaction
+ 3. Reusable UI Components
 
-- Center content at a maximum width of about 1,160px, with desktop columns for dashboard/account panels.
-- Below 680px, collapse multi-column layouts to one column and keep controls usable on narrow screens.
-- Use short hover transitions; honor `prefers-reduced-motion` by reducing transitions and smooth scrolling.
+The application uses reusable UI components to maintain a consistent design throughout the platform.
+
+The navigation bar and footer provide common navigation across the application. The navigation bar contains the CyberShield brand logo and page links, while the footer includes useful links and an educational safety disclaimer.
+
+Buttons and links are designed with different styles, including primary cyan gradient buttons, dark navy buttons, and white bordered secondary buttons. These components include hover and disabled states to improve interaction.
+
+Cards are used to display features, safety guides, incident information, recommendations, privacy settings, action plans, and vulnerability details. They share a consistent white background, light borders, and spacing.
+
+Assessment components include question cards, answer choices, progress bars, and previous and next navigation buttons. The recovery checklist contains seven checkable tasks with progress indicators and a reset option to help users track their recovery activities.
+
+Forms include input fields, visible labels, validation messages, and error feedback. Loading indicators and empty states are also provided to improve the user experience.
+
+Account and chat components support account management, action-plan editing, task lists, chat messages, input fields, and status indicators.
+ 4. Layout and Responsiveness
+
+
+The application follows a responsive layout with a maximum content width of approximately 1,160px. Desktop screens use multiple columns wherever necessary to organize information clearly. On smaller screens below 680px, multi-column layouts are converted into single-column layouts to ensure proper display.
+
+Consistent spacing, padding, and alignment are maintained across different sections. Buttons, cards, and input fields are designed to remain accessible and easy to use on mobile devices.
+
+5. Interaction and Accessibility
+
+CyberShield uses smooth and short hover transitions to provide feedback when users interact with interface elements. Buttons and form controls include clear visual states, and keyboard navigation is supported through visible focus indicators.
+
+The application maintains readable text and sufficient color contrast to improve accessibility. It also respects the `prefers-reduced-motion` setting by reducing unnecessary animations and smooth scrolling.
+
+Conclusion
+
+The CyberShield design system provides a consistent visual structure for the application. By combining a professional color palette, readable typography, reusable UI components, and responsive layouts, it creates a modern and accessible platform focused on cybersecurity awareness and account recovery.
