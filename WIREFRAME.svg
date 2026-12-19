@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1180" viewBox="0 0 1800 1180" role="img" aria-labelledby="title description">
+  <title id="title">CyberShield low-fidelity wireframe</title>
+  <desc id="description">Three desktop screens showing the CyberShield assessment dashboard, private action plans, and AI safety chat.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f1f4f6}.frame{fill:#fff;stroke:#aeb9c1;stroke-width:2}.bar{fill:#e6eaed}.panel{fill:#fff;stroke:#aeb9c1;stroke-width:2}.soft{fill:#f1f4f6;stroke:#c3cbd0;stroke-width:1.5}.line{stroke:#8e9aa2;stroke-width:3;stroke-linecap:round}.thin{stroke:#aeb9c1;stroke-width:2}.ink{fill:#46545d;font:600 18px Arial,sans-serif}.small{fill:#66747c;font:14px Arial,sans-serif}.label{fill:#33414a;font:700 23px Arial,sans-serif}.sub{fill:#68767e;font:16px Arial,sans-serif}.tag{fill:#56636b;font:700 13px Arial,sans-serif;letter-spacing:1.5px}.button{fill:#e1e6e9;stroke:#919da5;stroke-width:1.5}.num{fill:#7c8990;font:700 15px Arial,sans-serif}
+    </style>
+  </defs>
+  <rect class="bg" width="1800" height="1180"/>
+  <text x="70" y="66" class="tag">CYBERSHIELD · LOW-FIDELITY WIREFRAME</text>
+  <text x="70" y="108" class="label" style="font-size:30px">Assessment results, saved action plans, and AI guidance</text>
+  <text x="70" y="139" class="sub">Desktop layouts · grayscale structure draft · review with the team before submission</text>
+
+  <!-- Screen 1: assessment dashboard -->
+  <g transform="translate(65 185)">
+    <text x="0" y="0" class="tag">01 / DASHBOARD</text>
+    <rect class="frame" x="0" y="22" width="530" height="900" rx="12"/>
+    <rect class="bar" x="0" y="22" width="530" height="66" rx="12"/><rect class="bar" x="0" y="76" width="530" height="12"/>
+    <rect x="22" y="40" width="30" height="30" rx="8" fill="#cbd2d7"/><text x="64" y="60" class="ink">CyberShield</text>
+    <text x="230" y="60" class="small">Assessment   Dashboard   Recovery</text>
+    <text x="32" y="132" class="small">Home  /  Dashboard</text>
+    <text x="32" y="179" class="tag">YOUR SECURITY SNAPSHOT</text>
+    <text x="32" y="216" class="label">Small steps, stronger accounts</text>
+    <text x="32" y="246" class="sub">Review your answers and choose a practical next step.</text>
+    <rect class="panel" x="32" y="272" width="218" height="183" rx="10"/>
+    <text x="52" y="305" class="tag">ASSESSMENT SCORE</text><circle cx="141" cy="375" r="47" fill="#f1f4f6" stroke="#b3bdc3" stroke-width="9"/><text x="124" y="382" class="label">72</text><text x="178" y="382" class="small">/100</text>
+    <rect class="panel" x="270" y="272" width="228" height="183" rx="10"/><text x="290" y="305" class="tag">YOUR ANSWERS</text>
+    <line class="thin" x1="290" y1="324" x2="478" y2="324"/><text x="290" y="352" class="small">Two-step verification</text><text x="444" y="352" class="num">YES</text>
+    <line class="thin" x1="290" y1="367" x2="478" y2="367"/><text x="290" y="395" class="small">Unique passwords</text><text x="430" y="395" class="num">NOT SURE</text>
+    <line class="thin" x1="290" y1="410" x2="478" y2="410"/><text x="290" y="438" class="small">Recovery options</text><text x="444" y="438" class="num">YES</text>
+    <text x="32" y="504" class="label">Recommended next steps</text>
+    <rect class="panel" x="32" y="522" width="466" height="82" rx="9"/><circle cx="61" cy="563" r="17" fill="#e1e6e9"/><text x="55" y="569" class="num">1</text><text x="91" y="555" class="ink">Use a password manager</text><text x="91" y="580" class="small">Make each account password unique.</text><rect class="button" x="420" y="545" width="57" height="34" rx="7"/><text x="433" y="567" class="small">Open</text>
+    <rect class="panel" x="32" y="615" width="466" height="82" rx="9"/><circle cx="61" cy="656" r="17" fill="#e1e6e9"/><text x="55" y="662" class="num">2</text><text x="91" y="648" class="ink">Review signed-in devices</text><text x="91" y="673" class="small">Sign out of sessions you do not recognize.</text><rect class="button" x="420" y="638" width="57" height="34" rx="7"/><text x="433" y="660" class="small">Open</text>
+    <rect class="soft" x="32" y="722" width="466" height="74" rx="9"/><text x="52" y="753" class="ink">Need account recovery?</text><text x="52" y="779" class="small">Open the step-by-step recovery guide.</text><rect class="button" x="354" y="741" width="123" height="36" rx="7"/><text x="367" y="764" class="small">View recovery</text>
+    <text x="32" y="853" class="small">Your answers stay in this browser. No passwords collected.</text>
+  </g>
+
+  <!-- Screen 2: protected action plans -->
+  <g transform="translate(635 185)">
+    <text x="0" y="0" class="tag">02 / MY ACTION PLANS</text>
+    <rect class="frame" x="0" y="22" width="530" height="900" rx="12"/>
+    <rect class="bar" x="0" y="22" width="530" height="66" rx="12"/><rect class="bar" x="0" y="76" width="530" height="12"/>
+    <rect x="22" y="40" width="30" height="30" rx="8" fill="#cbd2d7"/><text x="64" y="60" class="ink">CyberShield</text><text x="330" y="60" class="small">Guides   Privacy</text><rect class="button" x="432" y="39" width="76" height="34" rx="7"/><text x="445" y="61" class="small">Log out</text>
+    <text x="32" y="132" class="small">Home  /  My plans</text>
+    <text x="32" y="179" class="tag">PRIVATE TO YOUR ACCOUNT</text><text x="32" y="216" class="label">Your security action plans</text><text x="32" y="246" class="sub">Keep reminders for the safety steps you want to take.</text>
+    <rect class="panel" x="32" y="273" width="466" height="344" rx="10"/><text x="54" y="310" class="tag">NEW PLAN</text><text x="54" y="343" class="ink">Add an action plan</text>
+    <text x="54" y="379" class="small">Plan name</text><rect class="soft" x="54" y="390" width="422" height="42" rx="6"/><text x="68" y="416" class="small">Review my email account security</text>
+    <text x="54" y="467" class="small">Steps</text><rect class="soft" x="54" y="478" width="422" height="88" rx="6"/><text x="68" y="505" class="small">1. Open the service's official security page…</text><line class="thin" x1="68" y1="523" x2="439" y2="523"/><line class="thin" x1="68" y1="542" x2="360" y2="542"/>
+    <text x="54" y="589" class="small">Never enter passwords or recovery codes here.</text><rect class="button" x="54" y="645" width="132" height="40" rx="7"/><text x="70" y="670" class="small">Create plan</text>
+    <text x="32" y="733" class="label">Saved plans</text>
+    <rect class="panel" x="32" y="751" width="466" height="106" rx="9"/><text x="54" y="784" class="ink">Review my email account security</text><text x="54" y="811" class="small">Open official security page; review active sessions…</text><text x="54" y="839" class="small">Edit</text><text x="104" y="839" class="small">Delete</text>
+    <text x="32" y="885" class="small">Each account can read and change only its own plans.</text>
+  </g>
+
+  <!-- Screen 3: product-aware AI chat -->
+  <g transform="translate(1205 185)">
+    <text x="0" y="0" class="tag">03 / ASK CYBERSHIELD</text>
+    <rect class="frame" x="0" y="22" width="530" height="900" rx="12"/>
+    <rect class="bar" x="0" y="22" width="530" height="66" rx="12"/><rect class="bar" x="0" y="76" width="530" height="12"/>
+    <rect x="22" y="40" width="30" height="30" rx="8" fill="#cbd2d7"/><text x="64" y="60" class="ink">CyberShield</text><text x="305" y="60" class="small">Safety guides   Privacy</text>
+    <text x="32" y="132" class="small">Home  /  Ask CyberShield</text>
+    <text x="32" y="179" class="tag">AI ACCOUNT-SAFETY GUIDE</text><text x="32" y="216" class="label">Ask a security question</text><text x="32" y="246" class="sub">General guidance about account safety and recovery.</text>
+    <rect class="panel" x="32" y="274" width="466" height="534" rx="10"/>
+    <circle cx="66" cy="321" r="16" fill="#e1e6e9"/><text x="94" y="316" class="small">CyberShield</text><rect class="soft" x="94" y="326" width="362" height="90" rx="8"/><text x="110" y="354" class="small">Hi, I can explain safety basics and</text><text x="110" y="376" class="small">recovery steps. Never share passwords,</text><text x="110" y="398" class="small">one-time codes, or recovery codes.</text>
+    <rect x="186" y="445" width="270" height="58" rx="8" fill="#e7ebee"/><text x="203" y="480" class="small">What should I do after a suspicious alert?</text>
+    <circle cx="66" cy="540" r="16" fill="#e1e6e9"/><text x="94" y="535" class="small">CyberShield</text><rect class="soft" x="94" y="545" width="362" height="134" rx="8"/><text x="110" y="574" class="small">Open the service's official website or app.</text><text x="110" y="598" class="small">Change your password there, review sessions,</text><text x="110" y="622" class="small">and enable two-step verification. I can't</text><text x="110" y="646" class="small">inspect or confirm activity on your account.</text>
+    <rect class="soft" x="52" y="721" width="341" height="48" rx="7"/><text x="68" y="751" class="small">Ask about account safety…</text><rect class="button" x="405" y="721" width="72" height="48" rx="7"/><text x="421" y="751" class="small">Send</text>
+    <text x="32" y="839" class="small">Do not share personal information or secrets in chat.</text><text x="32" y="864" class="small">Confirm important steps with the service's help center.</text>
+  </g>
+  <text x="70" y="1155" class="small">Flow: take assessment → review recommendations → save a personal action plan → ask for general guidance.</text>
+</svg>
