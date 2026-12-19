@@ -20,13 +20,16 @@ Updated against the rubric provided by the team on 19 December 2026.
 - [x] `PROJECT-PLAN.md` records issues, owners, priorities, expected outcomes, and statuses as a repository task board.
 - [x] GitHub issues #1–#11 are closed.
 - [x] Pull requests #12, #13, and #14 are merged.
+- [x] Reviewed formatting-only changes to `AssessmentQuestion.jsx` and `RecoveryChecklist.jsx` in commit `4ee49d8`; no functional changes were introduced.
 - [x] Git history contains meaningful commits by both Sanjana S Gowda and Brinda Poojari.
 
 ## MVP and verification
 
 - [x] Next.js App Router pages, reusable components, React Context, and local project data support the core assessment/recovery flow.
 - [x] Optional Firebase, NIST NVD, and Gemini integrations are documented separately from the core flow.
-- [x] `npm test` passes (2 tests), `npm run lint` passes, and `npm run build` passes on the latest merged `main` code.
+- [x] `npm test` passes (2 tests) on the latest merged `main` code.
+- [x] `npm run lint` and `npm run build` pass after component formatting in commit `4ee49d8`.
+- [x] Production deployment is ready at [cybershield-sigma-blue.vercel.app](https://cybershield-sigma-blue.vercel.app) from commit `4ee49d8`; Vercel Authentication protection is enabled.
 - [x] Local route smoke check returned HTTP 200 for home, assessment, dashboard, recovery, checklist, safety guides, privacy, chat, login, and account.
 - [ ] Both students complete a browser walkthrough at desktop and mobile widths.
 - [ ] If demonstrating Firebase or Gemini, configure and verify those services before the presentation; otherwise demo the core local-data flow.
