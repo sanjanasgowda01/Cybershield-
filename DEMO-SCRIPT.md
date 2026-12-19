@@ -1,12 +1,12 @@
-# Tech Sprint 2.0 demo run-of-show
+# CyberShield live-demo run-of-show
 
-Record a 90–120 second walkthrough after adding the Firebase and Gemini environment values. Use a demo account and non-sensitive sample text only; do not show API keys, passwords, or recovery codes.
+Target length: 90–120 seconds. Start the app with `npm run dev` and open `http://localhost:3000`. Use sample answers and non-sensitive text only. Never show API keys, passwords, one-time codes, or recovery codes.
 
-1. **Problem and scope (10 sec):** CyberShield gives people practical account-safety and recovery guidance. It does not scan accounts or devices.
-2. **Existing product flow (20 sec):** Open the assessment, answer a question, then show the dashboard and recovery checklist.
-3. **Authentication and CRUD (25 sec):** Sign in, create an action plan, edit it, then delete it. Show that it appears in the signed-in user's account.
-4. **Public API (15 sec):** Open Safety Guides and show the NIST NVD feed. Mention its loading/error states and that it is educational data, not a scan of the user's device.
-5. **AI assistant (20 sec):** Ask a general question such as “What are some safe steps after a suspicious sign-in alert?” Show the response and the caution not to enter account secrets.
-6. **Implementation and contribution (10 sec):** Briefly point out the Firebase rules, environment example, and each student's own contribution/commit.
+1. **Problem and product reference (15 sec):** Explain that people need clear account-safety and recovery steps. Mention NordProtect as the Product Hunt reference and clarify that CyberShield is an original educational MVP, not an identity-monitoring service.
+2. **Assessment flow (25 sec):** Start at Home, answer assessment questions, and show the results/recommendations dashboard.
+3. **Recovery flow (20 sec):** Open recovery guidance and interact with the checklist. Show progress changing as items are completed.
+4. **Guides and architecture (20 sec):** Show Safety Guides. Explain the App Router pages, reusable components, React Context, and local project data used by the core flow.
+5. **Optional features (10 sec):** Show the chatbot only if Gemini is configured and verified; show sign-in/action plans only if Firebase is configured and verified. These are extensions, not prerequisites for the core demo.
+6. **Team and GitHub (15 sec):** Each student explains their contribution and one other part of the implementation. Point to issues #1–#11 and merged PRs #12–#14.
 
-The team still needs to record and submit the actual demo video or presentation link.
+Before presenting, both students should click through the core flow at desktop and mobile widths, verify the data resets or persists as expected, and rehearse the speaking order. If an optional service is unavailable, skip it and continue with the core local-data flow.

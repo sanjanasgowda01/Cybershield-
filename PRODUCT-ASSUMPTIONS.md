@@ -8,7 +8,8 @@ It helps users who do not know how to respond when their accounts are hacked or 
 
 3.Who are the target users?
 
-Our target users include individuals, students, businesses, organizations, and anyone who uses online accounts, digital services, or computer systems and needs help with cybersecurity.
+
+Our primary target users are students and individuals who regularly use online accounts, social media, email, and digital services. It is especially useful for people who have limited cybersecurity knowledge and need simple guidance to protect their accounts or respond to suspected security incidents.
 
 4.What is the main use case?
 
