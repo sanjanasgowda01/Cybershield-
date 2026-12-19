@@ -7,10 +7,12 @@
 This script describes the implementation in the repository. Before presenting, verify the live services and the deployed link:
 
 - The Vercel project currently has no production environment variables, and Vercel Authentication is enabled. The deployed URL may ask visitors to sign in.
+- Production URL: [https://cybershield-sigma-blue.vercel.app](https://cybershield-sigma-blue.vercel.app). Confirm evaluator access before presenting.
 - Add and verify the Firebase client variables in Vercel, enable Email/Password and Google providers, and apply `database.rules.json` to the Realtime Database before demonstrating live sign-in or saved plans.
 - Add `GOOGLE_API_KEY` and `GEMINI_MODEL=gemini-3.8-flash` in Vercel before demonstrating live chatbot replies. The API route currently falls back to the retired `gemini-2.0-flash` model if no model is configured.
 - Check that the NIST NVD feed loads. It returned HTTP 502 during the latest local check; if it is still unavailable, show its error state and explain the integration without claiming live results.
 - Make the deployed link accessible to the evaluators, or use the local app for the demo. Never show or share passwords, one-time codes, recovery codes, API keys, or other secrets.
+- Keep API keys in environment variables only. `.env.local` is for local development; use the placeholder names in `.env.example` as the setup guide and never commit secret values.
 
 ## 1. Introduction
 
@@ -93,6 +95,8 @@ This script describes the implementation in the repository. Before presenting, v
 
 **Brinda:** We tracked development with GitHub Issues #1–#11 and merged Pull Requests #12–#14. The repository's `PROJECT-PLAN.md` records the task split and outcomes; it is a tracked Markdown task board.
 
+**Sanjana:** The README explains how to install and run the app, and `.env.example` lists the environment variables needed for Firebase and Gemini. Our Git history shows meaningful commits from both team members.
+
 **Sanjana:** I worked on the app shell and homepage, assessment, recovery guide and checklist, incident and privacy pages, Firebase sign-in and action-plan CRUD, initial chatbot and vulnerability-feed implementation, wireframe, and project documentation.
 
 **Brinda:** I worked on the recommendations dashboard, navigation and interface improvements, security and privacy work, future-threat research, and chatbot safety-guide content and error handling. We have both contributed code and should both be ready to explain the complete application.
@@ -107,7 +111,9 @@ This script describes the implementation in the repository. Before presenting, v
 
 **Brinda:** If the NVD service is responding, I will show the public vulnerability records and explain that they do not scan a user's device. If it is unavailable, I will show the error state.
 
-**Sanjana:** If Firebase is configured, I will sign in with a test account and demonstrate creating, reading, editing, and deleting a non-sensitive action plan. If Gemini is configured, we will ask the chatbot a general account-safety question and show the conversation history. We will not display any credentials or personal secrets.
+**Sanjana:** If Firebase is configured, I will demonstrate Email/Password sign-in and Google Sign-In with a test account. The account page is protected by an authentication check. I will create, read, edit, and delete a non-sensitive action plan, then log out. These plans are stored under the signed-in user's ID and protected by the Realtime Database rules.
+
+**Brinda:** If Gemini is configured, we will ask the chatbot a general account-safety question and show the conversation history. The chat request goes through our Next.js API route, which calls Gemini through LangChain. We will not display credentials or personal secrets.
 
 ## 14. Learning Outcomes
 
