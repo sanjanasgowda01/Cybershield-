@@ -46,10 +46,11 @@ This script describes the implementation in the repository. Before presenting, v
 - Account-recovery guidance and a seven-step interactive checklist.
 - Privacy recommendations and information about common incidents.
 - A public NIST National Vulnerability Database feed.
-- Firebase Email/Password and Google sign-in, with per-user action-plan create, read, update, and delete operations.
 - A Gemini chatbot implemented through a Next.js API route with LangChain.
 
-**Sanjana:** Assessment questions, recovery guidance, recommendations, and safety-guide content use local project data. Personal action plans are stored under each signed-in user's ID in Firebase Realtime Database. The chatbot sends recent conversation history to the server route, which supplies CyberShield safety guidance to Gemini.
+**Sanjana:** I will explain the Firebase features: Email/Password and Google sign-in, protected account access, logout, and per-user action-plan create, read, update, and delete operations. Assessment questions, recovery guidance, recommendations, and safety-guide content use local project data. Personal action plans are stored under each signed-in user's ID in Firebase Realtime Database.
+
+**Brinda:** The chatbot sends recent conversation history to the server route, which supplies CyberShield safety guidance to Gemini.
 
 **Brinda:** Automatic hacking detection, antivirus scanning, automatic account recovery, and automatic changes to users' account settings are outside our scope. The vulnerability feed shows public records; it does not determine whether a user's device or account is affected.
 
@@ -69,33 +70,31 @@ This script describes the implementation in the repository. Before presenting, v
 
 **Sanjana:** The project uses Next.js App Router and React. It is a mixed JavaScript and TypeScript codebase: many pages and components use JavaScript, while authentication, account management, chat, and API routes include TypeScript.
 
-**Brinda:** We use React Context for shared application state and authentication state. Firebase provides authentication and Realtime Database; the NIST NVD is the public REST API; and the chatbot uses Gemini through LangChain. Git and GitHub support version control and team collaboration.
+**Brinda:** We use React Context for shared application state and authentication state. The NIST NVD is the public REST API, and the chatbot uses Gemini through LangChain. Git and GitHub support version control and team collaboration.
 
 ## 9. Next.js Architecture
 
 **Sanjana:** The `app` directory contains the routes. For example, `app/page.jsx` is the homepage, `app/chat/page.tsx` is the chat page, and `app/incidents/page.jsx` shows incident information.
 
-**Brinda:** The Next.js API routes are `app/api/chat/route.ts` for Gemini and `app/api/vulnerabilities/route.ts` for the NVD request. Reusable components are in `src/components`, shared contexts are in `src/context`, project content is in `src/data`, and Firebase initialization is in `src/lib/firebase.ts`.
+**Brinda:** The Next.js API routes are `app/api/chat/route.ts` for Gemini and `app/api/vulnerabilities/route.ts` for the NVD request. Reusable components are in `src/components`, shared contexts are in `src/context`, and project content is in `src/data`.
 
 ## 10. React Context
 
 **Brinda:** React Context lets related components use shared state without passing the same props through every level of the component tree.
 
-**Sanjana:** `CyberShieldContext` shares assessment and checklist state. `AuthContext` shares the Firebase user, loading status, configuration status, and logout action. The account page redirects unsigned-in users to sign-in, and the Realtime Database rules restrict reads and writes to the matching authenticated user ID.
+**Sanjana:** `CyberShieldContext` shares assessment and checklist state. `AuthContext` shares the Firebase user, loading status, configuration status, and logout action. Firebase is initialized in `src/lib/firebase.ts`. The account page redirects unsigned-in users to sign-in, and the Realtime Database rules restrict reads and writes to the matching authenticated user ID.
 
 ## 11. Data and External Services
 
 **Sanjana:** Static project data supplies the assessment questions, recommendations, recovery guidance, and safety guides. It is not a substitute for the backend features.
 
-**Brinda:** Firebase Realtime Database stores each user's action plans separately under `users/{uid}/plans`. The application uses push/read/update/delete operations, and `database.rules.json` contains per-user access rules. We will only claim that this is working live after confirming the rules are applied in Firebase.
+**Sanjana:** Firebase Realtime Database stores each user's action plans separately under `users/{uid}/plans`. The application uses push/read/update/delete operations, and `database.rules.json` contains per-user access rules. We will only claim that this is working live after confirming the rules are applied in Firebase.
 
 **Sanjana:** The NVD feed has loading, error, and empty states. The chatbot also handles missing configuration and failed responses. External services can be unavailable, so we show those states instead of presenting missing data as a successful result.
 
 ## 12. GitHub Workflow and Team Contributions
 
-**Brinda:** We tracked development with GitHub Issues #1–#11 and merged Pull Requests #12–#14. The repository's `PROJECT-PLAN.md` records the task split and outcomes; it is a tracked Markdown task board.
-
-**Sanjana:** The README explains how to install and run the app, and `.env.example` lists the environment variables needed for Firebase and Gemini. Our Git history shows meaningful commits from both team members.
+**Sanjana:** We tracked development with GitHub Issues #1–#11 and merged Pull Requests #12–#14. The repository's `PROJECT-PLAN.md` records the task split and outcomes; it is a tracked Markdown task board. The README explains how to install and run the app, and `.env.example` lists the environment variables needed for Firebase and Gemini. Our Git history shows meaningful commits from both team members.
 
 **Sanjana:** I worked on the app shell and homepage, assessment, recovery guide and checklist, incident and privacy pages, Firebase sign-in and action-plan CRUD, initial chatbot and vulnerability-feed implementation, wireframe, and project documentation.
 
