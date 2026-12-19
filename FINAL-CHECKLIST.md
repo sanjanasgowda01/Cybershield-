@@ -29,7 +29,7 @@ Updated against the rubric provided by the team on 19 December 2026.
 - [x] Optional Firebase, NIST NVD, and Gemini integrations are documented separately from the core flow.
 - [x] `npm test` passes (2 tests) on the latest merged `main` code.
 - [x] `npm run lint` and `npm run build` pass after component formatting in commit `4ee49d8`.
-- [x] Production deployment is ready at [cybershield-sigma-blue.vercel.app](https://cybershield-sigma-blue.vercel.app) from commit `4ee49d8`; Vercel Authentication protection is enabled.
+- [x] CyberShield is deployed to Vercel at [cybershield-sigma-blue.vercel.app](https://cybershield-sigma-blue.vercel.app) from commit `4ee49d8`; Vercel Authentication protection is enabled.
 - [x] Local route smoke check returned HTTP 200 for home, assessment, dashboard, recovery, checklist, safety guides, privacy, chat, login, and account.
 - [ ] Both students complete a browser walkthrough at desktop and mobile widths.
 - [ ] If demonstrating Firebase or Gemini, configure and verify those services before the presentation; otherwise demo the core local-data flow.
