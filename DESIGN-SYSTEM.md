@@ -1,28 +1,41 @@
 # CyberShield design system
 
-This document records the visual system already used in the app stylesheet and the additions for the account and AI features.
+These tokens and reusable patterns are taken from the current app styles in `app/globals.css`.
 
 ## Colors
 
-- Deep navy `#0b1d32`: primary brand surface and footer.
-- Ink `#12283f`: main text.
-- Teal `#19bfd0` and blue `#1682d4`: primary actions and highlights.
-- Pale gray `#f4f8fa`: quiet panel backgrounds.
-- Green `#15845b`, orange `#c77b22`, and red `#c54c57`: status feedback.
-- White `#ffffff`: page and card surfaces.
+| Role | Token | Value | Use |
+|---|---|---|---|
+| Primary | `--navy` | `#0b1d32` | Brand, header actions, footer |
+| Secondary | `--cyan` | `#19bfd0` | Main call-to-action gradient and highlights |
+| Accent | `--blue` | `#1682d4` | Secondary emphasis and interactive accents |
+| Background | `--pale` / white | `#f4f8fa` / `#ffffff` | Quiet panels / page and card surfaces |
+| Text | `--ink` / `--muted` | `#12283f` / `#6e7e8d` | Main text / supporting text |
+| Error | `--red` | `#c54c57` | Form and request errors |
+| Success | `--green` | `#15845b` | Completed or positive status |
+| Warning | `--orange` | `#c77b22` | Caution and attention states |
+| Border | `--line` | `#e5ebef` | Card and control boundaries |
 
 ## Typography
 
-- Headings use Manrope with bold weights and tight tracking.
-- Body and controls use DM Sans, with system sans-serif fallbacks.
-- Eyebrow labels use 8–10px bold uppercase text with letter spacing.
-- Body copy uses 10–15px with 1.6–1.75 line height for the compact guidance cards.
+- **Font families:** Manrope for display headings; DM Sans for body text and controls; system sans-serif fallbacks.
+- **Headings:** Manrope 700–800. Hero headings scale from 41–61px; page headings scale from 34–45px; card headings are about 13–19px.
+- **Body:** DM Sans, normally 15px at the document level; compact card copy ranges from 10–13px with 1.6–1.75 line height.
+- **Buttons:** DM Sans, 12px, weight 700.
+- **Small text:** DM Sans, 8–10px for eyebrow labels (bold uppercase with 1.1–1.5px tracking); helper and breadcrumb text is typically 9–11px.
 
-## Components
+## Reusable components
 
-- Buttons: 8px rounded corners, compact bold labels, teal gradient for primary actions, white with a thin border for secondary actions.
-- Cards: white surfaces, 1px `#e5ebef` border, 8–11px radius, restrained shadow on key panels.
-- Form fields: full-width, bordered controls with visible labels and clear focus states.
-- Status messages: red for errors, green for completion, orange for caution; each state includes explanatory text.
-- Layout: centered content up to 1160px, two-column desktop panels, one-column mobile layout below 680px.
-- Motion: short hover transitions; reduced-motion preference disables transitions and smooth scrolling.
+- **Navbar and footer:** shared site navigation, brand mark, page links, and educational safety disclaimer.
+- **Buttons and links:** primary teal gradient, dark primary, and white bordered secondary variants with clear hover and disabled states.
+- **Cards:** feature, incident/safety guide, recommendation, privacy setting, action plan, and vulnerability cards share white surfaces, a light border, and compact spacing.
+- **Assessment controls:** question card, answer choices, progress bar, and previous/next actions.
+- **Recovery checklist:** seven checkable tasks, progress feedback, and reset action backed by shared context.
+- **Forms and status:** visible labels, focusable controls, inline error feedback, and empty/loading states.
+- **Account and chat:** protected action-plan editor/list and accessible chat message, status, input, and error components.
+
+## Layout and interaction
+
+- Center content at a maximum width of about 1,160px, with desktop columns for dashboard/account panels.
+- Below 680px, collapse multi-column layouts to one column and keep controls usable on narrow screens.
+- Use short hover transitions; honor `prefers-reduced-motion` by reducing transitions and smooth scrolling.
